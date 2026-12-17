@@ -1,0 +1,33 @@
+# 本地工作区：论文原文、分析蓝图、阅读材料、PPT 与预览都应放在这里
+# 仅供本地使用，不要提交到公开仓库
+work/
+
+# 防止论文成品误入版本库（需要时可在具体文件上用 git add -f 显式添加）
+*.pdf
+*.docx
+*.pptx
+*.zip
+
+# 环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 密钥与本地配置
+.env
+.env.*
+*.key
+*.pem
+
+# 编辑器与操作系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office 临时/锁文件
+~$*
+*.tmp
